@@ -1,0 +1,14 @@
+{
+  "name": "trip-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ابزار سفر: سرعت‌سنج GPS، مسیر و آب‌وهوا، دفترچه سفر، چک‌لیست",
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor-community/background-geolocation": "1.2.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.3"
+  }
+}
